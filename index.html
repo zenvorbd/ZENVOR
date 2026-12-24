@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4e7df"><title>ZENVOR — Wear Your Identity</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+  <a class="brand" href="#" aria-label="ZENVOR home"><span class="brand-mark">Z</span><span>ZENVOR</span></a>
+  <nav id="mainNav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="head-actions"><button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button><button class="icon-btn bag" id="cartBtn" aria-label="Shopping bag">♧ <b id="cartCount">0</b></button></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy"><p class="eyebrow">NEW SEASON · NEW ENERGY</p><h1>Wear your<br><em>identity.</em></h1><p>Everyday essentials. Elevated streetwear. Made to move with you.</p><a class="btn dark" href="#shop">SHOP THE COLLECTION <span>↗</span></a></div>
+  <div class="hero-art"><div class="hero-orbit"></div><div class="hero-card"><span> Z / 01</span><div class="hoodie-shape"><i></i></div><strong>OWN<br>YOUR<br>STYLE.</strong></div><div class="hero-sticker">ZENVOR<br>STUDIO<br>2026</div></div>
+</section>
+
+<section class="ticker"><span>BUILT FOR EVERY DAY</span><b>✳</b><span>DEFINED BY YOU</span><b>✳</b><span>WELCOME TO ZENVOR</span><b>✳</b><span>BUILT FOR EVERY DAY</span></section>
+
+<section class="categories section" id="collections">
+  <div class="section-head"><div><p class="eyebrow">FIND YOUR FIT</p><h2>Shop by category</h2></div><a href="#shop" class="text-link">View all ↗</a></div>
+  <div class="category-grid">
+    <button class="category-tile cat-hoodie" data-category="Hoodies"><span>01 / HOODIES</span><b>Hoodies ↗</b></button>
+    <button class="category-tile cat-tee" data-category="T-Shirts"><span>02 / T-SHIRTS</span><b>T-Shirts ↗</b></button>
+    <button class="category-tile cat-pants" data-category="Pants"><span>03 / PANTS</span><b>Pants ↗</b></button>
+    <button class="category-tile cat-oversize" data-category="Oversized"><span>04 / OVERSIZED</span><b>Oversized ↗</b></button>
+  </div>
+</section>
+
+<section class="shop section" id="shop">
+  <div class="section-head"><div><p class="eyebrow">THE ZENVOR EDIT</p><h2>Latest drops</h2></div><span class="muted" id="productTotal"></span></div>
+  <div class="shop-tools"><input id="searchInput" placeholder="Search products..." aria-label="Search products"><select id="categoryFilter"><option value="All">All categories</option><option>Hoodies</option><option>T-Shirts</option><option>Pants</option><option>Oversized</option></select><select id="sortFilter"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="promo"><div><p class="eyebrow">THE ZENVOR STANDARD</p><h2>Less noise.<br><em>More you.</em></h2><p>Thoughtful everyday pieces for a style that speaks for itself.</p><a href="#shop" class="btn light">EXPLORE PRODUCTS ↗</a></div><div class="promo-stamp">Z<br><small>EST. 2026</small></div></section>
+
+<section class="about section" id="about"><p class="eyebrow">WHO WE ARE</p><h2>Style is personal.<br><em>Make it yours.</em></h2><p>ZENVOR is built around confident self-expression and everyday comfort. Discover versatile pieces made to fit your rhythm.</p></section>
+</main>
+
+<footer id="contact"><div class="footer-brand"><a class="brand" href="#"><span class="brand-mark">Z</span><span>ZENVOR</span></a><p>Wear your identity.</p></div><div><b>Explore</b><a href="#shop">Shop all</a><a href="#collections">Collections</a><a href="#about">About us</a></div><div><b>Customer care</b><a href="#contact">Contact</a><a href="#" id="trackLink">Track an order</a><a href="#" id="policyLink">Shipping & Returns</a></div><div><b>Follow us</b><a href="#" id="facebookLink">Facebook</a><a href="#" id="instagramLink">Instagram</a><a href="#" id="tiktokLink">TikTok</a></div><small>© <span id="year"></span> ZENVOR. All rights reserved.</small></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer"><div class="drawer-head"><h3>Your bag</h3><button class="icon-btn closeDrawer">✕</button></div><div id="cartItems"></div><div class="cart-bottom"><div class="total-line"><span>Subtotal</span><b id="cartSubtotal">৳0</b></div><button class="btn dark full" id="checkoutBtn">PROCEED TO CHECKOUT</button></div></aside>
+
+<section class="modal" id="checkoutModal"><div class="modal-head"><h2>Checkout</h2><button class="icon-btn closeModal">✕</button></div><form id="checkoutForm">
+<label>Full name<input required name="name" placeholder="Your full name"></label>
+<label>Mobile number<input required name="phone" inputmode="tel" placeholder="01XXXXXXXXX"></label>
+<label>Email (optional)<input name="email" type="email" placeholder="you@example.com"></label>
+<label>Full address<textarea required name="address" placeholder="House, road, area, thana, district"></textarea></label>
+<div class="choice-row"><label class="choice"><input type="radio" name="area" value="inside" checked> Inside Dhaka <b id="insideFee">৳80</b></label><label class="choice"><input type="radio" name="area" value="outside"> Outside Dhaka <b id="outsideFee">৳130</b></label></div>
+<label>Payment method<select name="payment"><option>Cash on Delivery</option><option>bKash (manual confirmation)</option><option>Nagad (manual confirmation)</option></select></label>
+<label>Order note (optional)<textarea name="note" placeholder="Any special instructions?"></textarea></label>
+<div class="order-total"><span>Order total</span><strong id="checkoutTotal">৳0</strong></div><button class="btn dark full" type="submit">PLACE ORDER</button><p class="tiny muted">Demo checkout: orders are saved in this browser only until a live backend is connected.</p>
+</form></section>
+
+<section class="modal" id="productModal"><div class="modal-head"><h2>Product details</h2><button class="icon-btn closeModal">✕</button></div><div id="productDetail"></div></section>
+<section class="modal admin-modal" id="adminModal"><div class="modal-head"><div><p class="eyebrow">STORE CONTROL</p><h2>Admin dashboard</h2></div><button class="icon-btn closeModal">✕</button></div><div id="adminContent"></div></section>
+<button class="admin-trigger" id="adminTrigger" title="Admin demo">Z / ADMIN</button>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
